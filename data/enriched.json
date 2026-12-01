@@ -26,7 +26,7 @@
  "lb-2aPc": {
   "imdb_id": "tt0026138",
   "year": 1935,
-  "rating": 7.8,
+  "rating": 7.7,
   "genres": "Drama, Horror, Sci-Fi",
   "runtime": 75,
   "director": "James Whale"
@@ -222,6 +222,14 @@
   "genres": "Drama, Romance",
   "runtime": 90,
   "director": "Louis Malle"
+ },
+ "lb-29l6": {
+  "imdb_id": "tt0052572",
+  "year": 1959,
+  "rating": 8.4,
+  "genres": "Drama",
+  "runtime": 105,
+  "director": "Satyajit Ray"
  },
  "lb-2lkk": {
   "imdb_id": "tt0053134",
@@ -426,7 +434,7 @@
  "lb-22cQ": {
   "imdb_id": "tt0063518",
   "year": 1968,
-  "rating": 7.6,
+  "rating": 7.5,
   "genres": "Drama, Romance",
   "runtime": 138,
   "director": "Franco Zeffirelli"
@@ -2026,7 +2034,7 @@
  "lb-ZwQ": {
   "imdb_id": "tt0362790",
   "year": 2001,
-  "rating": 6.4,
+  "rating": 6.3,
   "genres": "Documentary, Short",
   "runtime": 37,
   "director": "J.M. Kenny"
@@ -3282,7 +3290,7 @@
  "lb-G22Q": {
   "imdb_id": "tt27830613",
   "year": 2026,
-  "rating": 7.5,
+  "rating": 7.6,
   "genres": "Animation, Fantasy, Romance",
   "runtime": null,
   "director": "Alice Mao, Sophia Paez"
@@ -3774,6 +3782,14 @@
   "genres": "Biography, Comedy, Drama",
   "runtime": 115,
   "director": "Lin-Manuel Miranda"
+ },
+ "lb-jLP8": {
+  "imdb_id": "tt8847712",
+  "year": 2021,
+  "rating": 7.1,
+  "genres": "Comedy, Drama, Romance",
+  "runtime": 107,
+  "director": "Wes Anderson"
  },
  "lb-jOF6": {
   "imdb_id": "tt8858104",
