@@ -223,14 +223,6 @@
   "runtime": 90,
   "director": "Louis Malle"
  },
- "lb-29l6": {
-  "imdb_id": "tt0052572",
-  "year": 1959,
-  "rating": 8.4,
-  "genres": "Drama",
-  "runtime": 105,
-  "director": "Satyajit Ray"
- },
  "lb-2lkk": {
   "imdb_id": "tt0053134",
   "year": 1959,
@@ -434,7 +426,7 @@
  "lb-22cQ": {
   "imdb_id": "tt0063518",
   "year": 1968,
-  "rating": 7.5,
+  "rating": 7.6,
   "genres": "Drama, Romance",
   "runtime": 138,
   "director": "Franco Zeffirelli"
@@ -579,7 +571,7 @@
   "imdb_id": "tt0070917",
   "year": 1973,
   "rating": 7.5,
-  "genres": "Horror, Mystery, Thriller",
+  "genres": "Horror, Musical, Mystery",
   "runtime": 88,
   "director": "Robin Hardy"
  },
@@ -2068,7 +2060,7 @@
   "year": 2008,
   "rating": 7.9,
   "genres": "Action, Adventure, Sci-Fi",
-  "runtime": 126,
+  "runtime": 125,
   "director": "Jon Favreau"
  },
  "lb-1Bv2": {
@@ -2819,7 +2811,7 @@
   "imdb_id": "tt1446714",
   "year": 2012,
   "rating": 7.0,
-  "genres": "Adventure, Sci-Fi",
+  "genres": "Adventure, Mystery, Sci-Fi",
   "runtime": 124,
   "director": "Ridley Scott"
  },
@@ -2827,7 +2819,7 @@
   "imdb_id": "tt14577874",
   "year": 2024,
   "rating": 6.6,
-  "genres": "Comedy, Mystery, Sci-Fi",
+  "genres": "Comedy, Horror, Mystery",
   "runtime": 103,
   "director": "Greg Jardin"
  },
@@ -3162,7 +3154,7 @@
  "lb-Di3O": {
   "imdb_id": "tt22245582",
   "year": 2025,
-  "rating": 6.8,
+  "rating": 6.7,
   "genres": "Documentary",
   "runtime": 74,
   "director": "Joshua Bailey"
@@ -3275,7 +3267,7 @@
   "imdb_id": "tt27369017",
   "year": 2026,
   "rating": 6.5,
-  "genres": "Action, Horror, Sci-Fi",
+  "genres": "Action, Horror, Mystery",
   "runtime": 157,
   "director": "Na Hong-jin"
  },
@@ -3298,7 +3290,7 @@
  "lb-X3MY": {
   "imdb_id": "tt37967547",
   "year": 2026,
-  "rating": 7.0,
+  "rating": 6.9,
   "genres": "Biography, Drama, Thriller",
   "runtime": 116,
   "director": "Danny Boyle"
@@ -3782,14 +3774,6 @@
   "genres": "Biography, Comedy, Drama",
   "runtime": 115,
   "director": "Lin-Manuel Miranda"
- },
- "lb-jLP8": {
-  "imdb_id": "tt8847712",
-  "year": 2021,
-  "rating": 7.1,
-  "genres": "Comedy, Drama, Romance",
-  "runtime": 107,
-  "director": "Wes Anderson"
  },
  "lb-jOF6": {
   "imdb_id": "tt8858104",
