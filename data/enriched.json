@@ -223,6 +223,14 @@
   "runtime": 90,
   "director": "Louis Malle"
  },
+ "lb-29l6": {
+  "imdb_id": "tt0052572",
+  "year": 1959,
+  "rating": 8.4,
+  "genres": "Drama",
+  "runtime": 105,
+  "director": "Satyajit Ray"
+ },
  "lb-2lkk": {
   "imdb_id": "tt0053134",
   "year": 1959,
@@ -858,7 +866,7 @@
  "lb-29Ts": {
   "imdb_id": "tt0087884",
   "year": 1984,
-  "rating": 8.1,
+  "rating": 8.0,
   "genres": "Drama",
   "runtime": 145,
   "director": "Wim Wenders"
@@ -1001,7 +1009,7 @@
  },
  "lb-26x4": {
   "imdb_id": "tt0097493",
-  "year": 1989,
+  "year": 1988,
   "rating": 7.1,
   "genres": "Comedy, Crime",
   "runtime": 103,
@@ -3154,7 +3162,7 @@
  "lb-Di3O": {
   "imdb_id": "tt22245582",
   "year": 2025,
-  "rating": 6.7,
+  "rating": 6.8,
   "genres": "Documentary",
   "runtime": 74,
   "director": "Joshua Bailey"
@@ -3458,7 +3466,7 @@
  "lb-TbG2": {
   "imdb_id": "tt35866986",
   "year": 2026,
-  "rating": 6.5,
+  "rating": 6.3,
   "genres": "Action, Comedy, Crime",
   "runtime": 121,
   "director": "David Leitch"
@@ -3774,6 +3782,14 @@
   "genres": "Biography, Comedy, Drama",
   "runtime": 115,
   "director": "Lin-Manuel Miranda"
+ },
+ "lb-jLP8": {
+  "imdb_id": "tt8847712",
+  "year": 2021,
+  "rating": 7.1,
+  "genres": "Comedy, Drama, Romance",
+  "runtime": 107,
+  "director": "Wes Anderson"
  },
  "lb-jOF6": {
   "imdb_id": "tt8858104",
